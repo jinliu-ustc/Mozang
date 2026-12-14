@@ -1,0 +1,26 @@
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
+*.apk
+*.hap
+*.aab
+*.p12
+*.p7b
+*.jks
+*.keystore
+*.pem
+*.key
+*.cer
+local.properties
+
+# Local development settings and credentials
+.env
+.env.*
+!.env.example
+*.pfx
+*.mobileprovision
+key.properties
+keystore.properties
+signing.properties
+*.log
