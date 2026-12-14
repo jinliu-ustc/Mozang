@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">墨藏</string>
+    <style name="GalleryTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0E0E0E</item>
+        <item name="android:statusBarColor">#0E0E0E</item>
+        <item name="android:navigationBarColor">#0E0E0E</item>
+        <item name="android:colorAccent">#DEC298</item>
+    </style>
+    <style name="AlbumDialog" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorBackground">#1C1916</item>
+        <item name="android:textColorPrimary">#F5F0E7</item>
+        <item name="android:colorAccent">#DEC298</item>
+    </style>
+</resources>
