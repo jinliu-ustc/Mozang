@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+ <defs>
+  <linearGradient id="bg" x2=".65" y2="1"><stop stop-color="#232221"/><stop offset=".64" stop-color="#111110"/><stop offset="1" stop-color="#090908"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2=".88" y2="1"><stop stop-color="#af8250"/><stop offset=".33" stop-color="#f9e6b7"/><stop offset=".7" stop-color="#cda66e"/><stop offset="1" stop-color="#a57d4b"/></linearGradient>
+ </defs>
+ <rect width="512" height="512" fill="url(#bg)"/>
+ <g stroke="url(#gold)" fill="none">
+  <path stroke-width="11" d="M107 81H405V431H107Z"/>
+  <path stroke-width="3.5" d="M124 98H388V414H124Z"/>
+  <path stroke-width="6" d="M107 134H158V81M355 81V134H405M107 378H158V431M355 431V378H405"/>
+ </g>
+ <circle cx="304" cy="190" r="42" fill="url(#gold)"/>
+ <path d="M125 311Q163 292 206 210Q212 202 217 209Q251 263 276 278L252 298Q226 268 211 237Q181 294 125 316Z" fill="url(#gold)"/>
+ <path d="M124 350Q222 339 320 254Q325 248 331 255Q366 291 389 296V302Q352 294 326 273Q241 342 124 355Z" fill="url(#gold)"/>
+ <path d="M215 370L315 367L298 372L215 373ZM231 385L282 383L273 387L230 388Z" fill="#bba079"/>
+ <rect x="331" y="318" width="24" height="39" fill="#b7422d" rx="3"/>
+ <path stroke="#f3d2a2" stroke-width="2.7" fill="none" d="M337 324H349V333H337ZM343 324V333 M336 340H350 M342 337V351 M337 343V350 M349 343V350"/>
+</svg>
