@@ -1,0 +1,46 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Keep the browser, HarmonyOS and Android builds on the same version of the gallery.
+def webRoot = rootProject.file('../web')
+def webAssets = layout.buildDirectory.dir('generated/mozang/assets')
+def webResources = layout.buildDirectory.dir('generated/mozang/res')
+def prepareGallery = tasks.register('prepareGallery', Sync) {
+    from(webRoot) {
+        include 'index.html'
+        into 'assets'
+    }
+    from(webRoot) {
+        include 'icon.png'
+        into 'res/drawable-nodpi'
+    }
+    into layout.buildDirectory.dir('generated/mozang')
+    doFirst {
+        ['index.html', 'icon.png'].each {
+            if (!new File(webRoot, it).isFile()) throw new GradleException("缺少 web/$it")
+        }
+    }
+}
+
+android {
+    namespace 'cn.mozang.gallery'
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    defaultConfig {
+        applicationId 'cn.mozang.gallery'
+        minSdk 23
+        targetSdk 35
+        versionCode 4
+        versionName '0.4'
+    }
+    sourceSets.main {
+        assets.srcDir webAssets
+        res.srcDir webResources
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+tasks.named('preBuild').configure { dependsOn prepareGallery }
